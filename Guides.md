@@ -1,7 +1,7 @@
 # Guides
 ## Converting Worlds
 How do I convert my 1.1.83, 1.1.0, or 1.0.0 world to 1.2.58?
-## Note: 
+### Note: 
 Not many structure adding/modifying mods were removed, but just to be safe, please follow this guide.
 ### Steps:
 * Backup your world before loading it in 1.2.58
